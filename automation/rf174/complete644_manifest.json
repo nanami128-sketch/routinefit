@@ -1,6 +1,6 @@
 {
-  "version": "1.7.5",
-  "versionCode": 177,
+  "version": "1.7.6",
+  "versionCode": 182,
   "count": 644,
   "base_commit": "be95241ce05420fad415202ca66772c20794c8d9",
   "package": "com.nanami128sketch.routinefit",

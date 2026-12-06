@@ -27,8 +27,8 @@ android {
         applicationId 'com.nanami128sketch.routinefit'
         minSdk 24
         targetSdk 36
-        versionCode 181
-        versionName '1.7.5'
+        versionCode 182
+        versionName '1.7.6'
     }
 
     sourceSets {
